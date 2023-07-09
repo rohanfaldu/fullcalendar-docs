@@ -15,8 +15,8 @@
   },
   "scripts": {
     "postinstall": "./scripts/postinstall.sh",
-    "dev": "npm run 'jekyll:clean' && concurrently --raw 'npm:jekyll:dev' 'npm:webpack:dev'",
-    "build": "npm run webpack:build && npm run jekyll:build",
+    "dev": "node init && npm run 'jekyll:clean' && concurrently --raw 'npm:jekyll:dev' 'npm:webpack:dev'",
+    "build": "node init && npm run webpack:build && npm run jekyll:build",
     "clean": "npm run webpack:clean && npm run jekyll:clean",
     "lint": "./scripts/lintspaces.cjs",
     "htmlproofer": "./scripts/htmlproofer.sh",
